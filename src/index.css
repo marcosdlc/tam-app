@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  background: #F7F4EC;
+  color: #1c1c1a;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar discreto para los paneles */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #C9C3AE; border-radius: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+
+/* Marco de teléfono reutilizable */
+.phone-frame {
+  width: 340px;
+  height: 720px;
+  border-radius: 44px;
+  border: 10px solid #1c1c1a;
+  background: #fff;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.35);
+}
+
+.phone-notch {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 130px;
+  height: 26px;
+  background: #1c1c1a;
+  border-bottom-left-radius: 16px;
+  border-bottom-right-radius: 16px;
+  z-index: 30;
+}
